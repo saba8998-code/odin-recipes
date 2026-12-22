@@ -1,1 +1,2 @@
 # odin-recipes
+I did project three times till this version with many mistakes. I added three dishes biryani , nihari and lasagna. I added description , steps , ingredients , back to home link and image to all recipes . i used h1 for main recipes headings and h2 for its sub headings . I used unordered list , ordered list in all three recipes pages and also in index.html file . i linked all three webpages to main index.html page. :) 
